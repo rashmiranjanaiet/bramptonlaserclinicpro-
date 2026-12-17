@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="1310" viewBox="0 0 512 1310">
+  <defs>
+    <linearGradient id="veneer" x2=".98" y2=".25">
+      <stop stop-color="#c7a88f"/><stop offset=".28" stop-color="#e2c5ae"/>
+      <stop offset=".62" stop-color="#e7cab7"/><stop offset="1" stop-color="#d2b49d"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".08" y2="1">
+      <stop stop-color="#957044"/><stop offset=".16" stop-color="#fff1c8"/>
+      <stop offset=".48" stop-color="#c2904b"/><stop offset=".73" stop-color="#f8db9d"/>
+      <stop offset="1" stop-color="#825a28"/>
+    </linearGradient>
+    <path id="arc" d="M519 441C417 335 333 228 232 228C121 228 94 317 94 426S134 624 232 624C327 624 426 514 519 414"/>
+  </defs>
+  <rect width="512" height="1310" fill="url(#veneer)" stroke="#654328" stroke-width="6"/>
+  <rect x="9" y="7" width="494" height="1299" fill="none" stroke="url(#gold)" stroke-width="9"/>
+  <use href="#arc" stroke="#936e49" stroke-width="32" fill="none"/>
+  <use href="#arc" stroke="url(#gold)" stroke-width="27" fill="none"/>
+  <use href="#arc" stroke="#ffefc1" stroke-width="2" fill="none"/>
+</svg>

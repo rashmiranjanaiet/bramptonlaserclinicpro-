@@ -1,0 +1,38 @@
+@use 'Preloader';
+
+.journey-clinic, .journey-web {
+    position: fixed;
+    inset: 0;
+    isolation: isolate;
+}
+.journey-clinic[inert] { pointer-events: none; }
+.journey-web {
+    background: #fff9f6;
+    z-index: 10;
+    transition: opacity .64s ease, visibility 0s;
+    &[inert] {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition-delay: 0s, .64s;
+    }
+}
+.journey-wait {
+    position: fixed;
+    z-index: 25;
+    bottom: 1.5em;
+    left: 50%;
+    translate: -50%;
+    white-space: nowrap;
+    font: 500 14px 'Clinic Sans', sans-serif;
+    color: white;
+    background: #67132b;
+    border-radius: 30px;
+    padding: 1em 1.6em;
+}
+.journey-clinic:has(.navigation-ui[data-exit=true]) {
+    .nav-controls:not(:has([aria-expanded=true])), .achievement-popup { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .journey-web { transition: none; }
+}

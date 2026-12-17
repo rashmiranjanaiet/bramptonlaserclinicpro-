@@ -1,0 +1,143 @@
+[
+  {
+    "title": "Hair Removal",
+    "image": "hair.webp",
+    "rows": [
+      [
+        "Upper Lips",
+        30,
+        150
+      ],
+      [
+        "Chin",
+        40,
+        200
+      ],
+      [
+        "Half Face",
+        60,
+        300
+      ],
+      [
+        "Full Face",
+        100,
+        500
+      ],
+      [
+        "Shoulders",
+        70,
+        350
+      ]
+    ]
+  },
+  {
+    "title": "Arms & Legs",
+    "image": "arms-legs.webp",
+    "rows": [
+      [
+        "Underarms",
+        60,
+        300
+      ],
+      [
+        "Half Arms",
+        80,
+        400
+      ],
+      [
+        "Full Arms",
+        150,
+        750
+      ],
+      [
+        "Half Legs",
+        100,
+        500
+      ],
+      [
+        "Full Legs",
+        200,
+        1000
+      ]
+    ]
+  },
+  {
+    "title": "Bikini & Body",
+    "image": "bikini-body.webp",
+    "rows": [
+      [
+        "Bikini Line",
+        60,
+        300
+      ],
+      [
+        "Bikini (French)",
+        80,
+        400
+      ],
+      [
+        "Brazilian",
+        100,
+        500
+      ],
+      [
+        "Chest",
+        80,
+        400
+      ],
+      [
+        "Full Back",
+        250,
+        1250
+      ]
+    ]
+  },
+  {
+    "title": "Stomach & Back",
+    "image": "stomach-back.webp",
+    "rows": [
+      [
+        "Stomach",
+        100,
+        500
+      ],
+      [
+        "Hands/Feet",
+        50,
+        250
+      ],
+      [
+        "Sideburns",
+        50,
+        250
+      ],
+      [
+        "Buttocks",
+        100,
+        500
+      ],
+      [
+        "Back and Shoulder",
+        300,
+        1500
+      ]
+    ]
+  },
+  {
+    "title": "Photo Facials & Skin Rejuvenation",
+    "image": "photo-facials.webp",
+    "rows": [
+      [
+        "Full Face",
+        180,
+        600
+      ],
+      [
+        "Full Face & Neck",
+        220,
+        790
+      ]
+    ],
+    "facial": true
+  }
+]

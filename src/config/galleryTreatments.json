@@ -1,0 +1,463 @@
+{
+  "phone": "tel:+16477092737",
+  "services": [
+    {
+      "slug": "hair-removal",
+      "name": "Laser Hair Removal",
+      "description": "Explore laser hair removal for the face and body, with single sessions and packages for individual areas.",
+      "photo": "/treatments/01.webp"
+    },
+    {
+      "slug": "skin-rejuvenation",
+      "name": "Skin Rejuvenation",
+      "description": "Talk to the clinic about changes in skin tone, visible pigmentation and photofacial options.",
+      "photo": "/treatments/02.webp"
+    },
+    {
+      "slug": "lash-extensions",
+      "name": "Lash Extensions",
+      "description": "Choose a lash length and style with the clinic, from a subtle accent to a fuller lash line.",
+      "photo": "/treatments/03.webp"
+    },
+    {
+      "slug": "lash-lift",
+      "name": "Lash Lift",
+      "description": "A lift curls your natural lashes. Discuss the shape you prefer and how to care for your lashes afterwards.",
+      "photo": "/treatments/04.webp"
+    },
+    {
+      "slug": "microblading",
+      "name": "Microblading",
+      "description": "Explore eyebrow shaping with fine, hair-like strokes. Ask about brow mapping, colour and aftercare.",
+      "photo": "/treatments/05.webp"
+    },
+    {
+      "slug": "facial-vessels",
+      "name": "Facial Vessels",
+      "description": "Discuss visible facial vessels and ask which areas the clinic can treat.",
+      "photo": "/treatments/06.webp"
+    },
+    {
+      "slug": "skin-typing",
+      "name": "Skin Typing",
+      "description": "Ask how your skin type and history inform a consultation and treatment choices.",
+      "photo": "/treatments/07.webp"
+    },
+    {
+      "slug": "vascular-lesions",
+      "name": "Vascular Lesions",
+      "description": "Browse the clinic’s clinical studies on visible vessels and discuss your concerns with the team.",
+      "photo": "/treatments/08.webp",
+      "guide": "facial-vessels"
+    },
+    {
+      "slug": "dermaloca-facials",
+      "name": "Dermaloca Facials",
+      "description": "Explore the clinic’s 60 and 75 minute facial options and discuss your skincare routine.",
+      "photo": "/treatments/09.webp"
+    }
+  ],
+  "guides": {
+    "hair-removal": {
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Intense Pulsed Light (IPL) and Laser Hair Removal"
+        },
+        {
+          "type": "h3",
+          "text": "IPL and Laser Hair Removal Simplified for Practitioners and Clients Alike."
+        },
+        {
+          "type": "p",
+          "text": "The demand for intense pulsed light (IPL) hair removal and laser hair removal treatments is at an all-time high. This is not surprising, considering that traditional hair removal via electrolysis or waxing is painful and expensive. Light-based hair removal permanently reduces unwanted facial and body hair, in fewer treatments and with more comfort than is possible with traditional procedures."
+        },
+        {
+          "type": "p",
+          "text": "In the 1990s, Palomar® pioneered permanent hair reduction after receiving the first FDA clearance for this procedure. Since then, Palomar lasers have been the industry standard that all others have been compared to, and validated by Palomar's strong patent position. Subsequent new technology developments from Palomar led to new, groundbreaking technology that improved clinical outcomes over a broader client base."
+        },
+        {
+          "type": "p",
+          "text": "Our hair removal technology delivers specific wavelengths, with large spot sizes, superior Contact Cooling™ and Smooth Pulse™ technology to provide comfortable treatments with excellent results for clients of all skin types, hair colors and hair thickness. Palomar's pioneering, patented technologies have been established as the most versatile, effective and profitable hair removal systems available. We put our industry-leading research and development efforts behind the perfection of the procedure."
+        },
+        {
+          "type": "p",
+          "text": "Palomar's hair removal equipment are clinically proven to produce results in removing unwanted hair from all areas of the body including the face, back, chest, leg, bikini line and underarm areas—with greater comfort and less down time. Our IPL and laser hair removal equipment make it easy for you to offer hair removal treatments for any skin type—including dark skin—in comfortable, cost-effective treatments with minimal risk and downtime."
+        },
+        {
+          "type": "h2",
+          "text": "The Palomar Solution"
+        },
+        {
+          "type": "h3",
+          "text": "How IPL and Laser Hair Removal Treatments Work"
+        },
+        {
+          "type": "p",
+          "text": "Highly targeted pulsed-light or laser technology destroys the structures that grow new hair, while Advanced Contact Cooling technology promotes client comfort."
+        },
+        {
+          "type": "h3",
+          "text": "Palomar offers the following for IPL and laser hair removal equipment:"
+        },
+        {
+          "type": "p",
+          "text": "StarLux® Platform, Palomar Icon™ System, Vectus™ Laser\nStarLux Application-Specific Handpieces\nLuxY™, LuxYs™, LuxR™, LuxRs™, Lux1064+™\nPalomar Icon Application-Specific Handpieces\nMaxY™, MaxYs™, MaxR™, MaxRs™, 1064+ Laser"
+        },
+        {
+          "type": "h3",
+          "text": "Benefits for Clients"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Excellent aesthetic outcomes",
+            "Long-term, lasting results",
+            "Fast treatment sessions",
+            "Advanced Contact Cooling technology to minimize discomfort"
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Benefits for Practitioners"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Effective on a wide variety of skin types",
+            "Comfortable for treating faces and necks with very dark skin",
+            "Varied wavelengths to target fine, coarse and light hair",
+            "Large spot size decreases procedure time",
+            "Small spot size ideal for underarm and bikini lines",
+            "Advanced Contact Cooling technology ensures patient comfort"
+          ]
+        }
+      ],
+      "hero": [
+        "/treatments/treatment-hair-hero.webp"
+      ],
+      "illustration": {
+        "photo": "/treatments/treatment-hair-animation.gif",
+        "caption": "Illustration of light interacting with hair follicles. The animation is conceptual; treatment depth and response vary."
+      },
+      "examples": [
+        {
+          "photo": "/clinical-studies/photos/14-13.avif",
+          "title": "Upper lip",
+          "credit": "Sean Doherty, MD"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-0.avif",
+          "title": "Arm",
+          "credit": "Sean Doherty, MD"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-20.avif",
+          "title": "Hair reduction example",
+          "credit": "Rafael Schulze, MD"
+        },
+        {
+          "photo": "/clinical-studies/photos/13-19.avif",
+          "title": "Back",
+          "credit": "Sean Doherty, MD"
+        }
+      ],
+      "studies": [
+        {
+          "title": "Clinical Comparison of Four Hair Removal Lasers and Light Sources",
+          "description": "Amin S., Goldberg D., Journal of Cosmetic and Laser Therapy, 2006",
+          "file": "goldberg-hair_clinical-comparison-of-four-hair-removal-lasers.pdf"
+        },
+        {
+          "title": "Effects of Fluence and Pulse Duration for Flashlamp Exposure on Hair Follicles",
+          "description": "Manstein D. et al., Lasers in Surgery and Medicine, 2001",
+          "file": "effects-of-fluence-and-pulsed-duration-for-flashlamp-exposure-on-hair.pdf"
+        },
+        {
+          "title": "Effects of Diode Laser Versus Flashlamp Exposure on Hair Follicles",
+          "description": "Manstein D. et al., Lasers in Surgery and Medicine, 2004",
+          "file": "effects-of-diode-laser-versus-flashlamp-exposure-on-hair.pdf"
+        }
+      ]
+    },
+    "skin-rejuvenation": {
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Skin Rejuvenation Treatments for Pigment and Vessel Clearance"
+        },
+        {
+          "type": "p",
+          "text": "The clinic’s original guide describes pulsed light and laser options for visible pigmentation and vessels. It discusses concerns such as sun damage, uneven tone, rosacea related redness, telangiectasia and angiomas. The right approach depends on the condition, skin type and assessment by a qualified practitioner."
+        },
+        {
+          "type": "h2",
+          "text": "How Skin Rejuvenation Works"
+        },
+        {
+          "type": "p",
+          "text": "Selected wavelengths of light are absorbed by targets in the skin. Melanin absorbs energy in some pigmented lesions; hemoglobin absorbs energy in some vascular lesions. The resulting heat can affect the target, after which the body gradually clears treated tissue. The original guide calls this selective photothermolysis."
+        },
+        {
+          "type": "p",
+          "text": "The original page describes StarLux and Palomar Icon systems and several handpieces. These are historical descriptions; ask the clinic which devices and treatments it currently offers."
+        },
+        {
+          "type": "h3",
+          "text": "Benefits described by the original guide"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Short treatment sessions",
+            "Options for different visible pigment and vessel concerns",
+            "Potentially limited downtime, depending on treatment"
+          ]
+        }
+      ],
+      "hero": [
+        "/treatments/skin-cleansing-sequence.gif"
+      ],
+      "illustration": {
+        "photo": "/treatments/skin-vascular-progression.gif",
+        "caption": "Conceptual animation of vascular light treatment. It does not show an individual result."
+      },
+      "examples": [
+        {
+          "photo": "/clinical-studies/photos/14-14.avif",
+          "title": "Photofacial · pigmentation",
+          "credit": "Haneef Alibhai, MD",
+          "ratio": "409 / 298"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-15.avif",
+          "title": "Photofacial · redness",
+          "credit": "Sean Doherty, MD",
+          "ratio": "409 / 270"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-16.avif",
+          "title": "Pigmented lesion",
+          "credit": "Amir Bajoghli, MD",
+          "ratio": "406 / 480"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-17.avif",
+          "title": "Pigmented lesions · hands",
+          "credit": "Sean Doherty, MD",
+          "ratio": "409 / 442"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-18.avif",
+          "title": "Vascular lesion · cheek",
+          "credit": "Randall Coverman, MD",
+          "ratio": "408 / 298"
+        },
+        {
+          "photo": "/clinical-studies/photos/14-19.avif",
+          "title": "Vascular lesion · chin",
+          "credit": "Michael Sinclair, MD",
+          "ratio": "409 / 256"
+        }
+      ],
+      "studies": [
+        {
+          "title": "IPL versus pulsed dye laser for visible facial vessels",
+          "description": "A randomized split-face study compared two devices for treating small visible vessels on the face.",
+          "file": "randomized-study-of-intense-pulsed-light.pdf"
+        },
+        {
+          "title": "Four light and laser devices compared",
+          "description": "A conference abstract compared StarLux LuxG, a pulsed dye laser, a KTP laser, and conventional IPL for small visible facial vessels.",
+          "file": "comparison-of-starlux-luxg-with-long-pulsed-pdl.pdf"
+        },
+        {
+          "title": "Vbeam versus StarLux IPL for facial redness",
+          "description": "In this split-face study, each participant received Vbeam on one side and StarLux IPL on the other. Researchers assessed redness and visible vessels.",
+          "file": "commparison-treatments-for-vascular-lesions-with-the-vbeam-and-ipl.pdf"
+        },
+        {
+          "title": "Pulsed light with and without radiofrequency",
+          "description": "A split-face study compared pulsed light alone with pulsed light plus radiofrequency for signs of sun-related skin aging.",
+          "file": "split-face-skin-rejuvenation-of-photoaged-skin.pdf"
+        }
+      ]
+    },
+    "facial-vessels": {
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Optimized Light for Vascular Lesions of the Face"
+        },
+        {
+          "type": "p",
+          "text": "Visible facial vessels can differ in size, depth and cause. The clinic’s original guide discusses telangiectasia, rosacea related redness, angiomas, hemangiomas, reticular veins and port wine stains. A consultation helps identify the concern and whether light treatment is suitable."
+        },
+        {
+          "type": "p",
+          "text": "The original page explains that selected light can heat blood in a targeted vessel. It describes the historical MaxG Optimized Light handpiece, which used dual-band filters and pulse controls to address vessels of different sizes. Ask the clinic which technology it currently offers."
+        },
+        {
+          "type": "h2",
+          "text": "How the treatment works"
+        },
+        {
+          "type": "p",
+          "text": "Hemoglobin absorbs selected wavelengths of light. Heat may damage a vessel wall so its appearance gradually changes. The diagrams below illustrate the original equipment’s approach; they do not predict an individual result."
+        }
+      ],
+      "hero": [
+        "/treatments/portrait-1.webp",
+        "/treatments/portrait-2.webp"
+      ],
+      "diagrams": [
+        {
+          "photo": "/treatments/PDLvsMaxG_v3.jpg",
+          "caption": "Comparison of vessel coagulation using pulsed dye laser and optimized light"
+        },
+        {
+          "photo": "/treatments/accuspectrum_graph.jpg",
+          "caption": "Dual wavelength bands targeting hemoglobin absorption"
+        },
+        {
+          "photo": "/treatments/smoothPulse_v5.jpg",
+          "caption": "Illustration of Smooth Pulse light delivery"
+        }
+      ],
+      "examples": [
+        {
+          "photo": "/clinical-studies/photos/13-2.avif",
+          "title": "Vascular lesion · example one",
+          "credit": "Haneef Alibhai, MD",
+          "ratio": "413 / 160"
+        },
+        {
+          "photo": "/clinical-studies/photos/13-3.avif",
+          "title": "Vascular lesion · example two",
+          "credit": "Sean Doherty, MD",
+          "ratio": "412 / 160"
+        },
+        {
+          "photo": "/clinical-studies/photos/13-4.avif",
+          "title": "Vascular lesion · example three",
+          "credit": "Amir Bajoghli, MD",
+          "ratio": "412 / 160"
+        },
+        {
+          "photo": "/clinical-studies/photos/13-5.avif",
+          "title": "Vascular lesion · example four",
+          "credit": "Sean Doherty, MD",
+          "ratio": "412 / 160"
+        }
+      ],
+      "studies": [
+        {
+          "title": "Characterization of an Optimized Light Source and Comparison to Pulsed Dye Laser for Superficial and Deep Vessel Clearance",
+          "description": "Weiss R. et al. · Lasers in Surgery and Medicine · 2011",
+          "file": "characterization-of-an-optimized-light-source-and.pdf"
+        },
+        {
+          "title": "New Optimized Light Source for Treatment of Vascular Lesions of the Skin",
+          "description": "Ross V. et al. · PMTI · 2010",
+          "file": "maxgwhitepaper2_final.pdf"
+        },
+        {
+          "title": "Optimum Spectrum and Pulse Shape for Vascular Lesion Treatment: The Science Behind MaxG",
+          "description": "Childs J. et al. · PMTI · 2010",
+          "file": "maxgwhitepaper_2010.pdf"
+        },
+        {
+          "title": "Randomized Study of Intense Pulsed Light and Pulsed Dye Laser in the Treatment of Facial Telangiectasia",
+          "description": "McMeekin T. et al. · Lasers in Surgery and Medicine · 2008",
+          "file": "randomized-study-of-intense-pulsed-light.pdf"
+        },
+        {
+          "title": "Comparison of StarLux LuxG with Long Pulsed PDL, Long Pulsed KTP, and Traditional IPL for Treatment of Telangiectasias",
+          "description": "Miranda C. and Narurkar V. · Lasers in Surgery and Medicine · 2006",
+          "file": "comparison-of-starlux-luxg-with-long-pulsed-pdl.pdf"
+        }
+      ]
+    },
+    "lash-lift": {
+      "hero": [
+        "/treatments/lift-open.webp",
+        "/treatments/lift-closed.webp"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A lash lift curls and raises your natural lashes for a more open looking lash line."
+        }
+      ],
+      "detail": "/clinical-studies/photos/13-15.avif"
+    },
+    "lash-extensions": {
+      "hero": [
+        "/treatments/extensions-before.webp",
+        "/treatments/extensions-after.webp"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lash extensions can add length and fullness to create a subtle or more defined eye look."
+        }
+      ],
+      "detail": "/clinical-studies/photos/13-16.avif"
+    },
+    "microblading": {
+      "hero": [
+        "/treatments/mirrored-blonde.webp",
+        "/treatments/blue-eyes.webp"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Microblading is listed by the clinic as a semi permanent eyebrow shaping service."
+        }
+      ],
+      "detail": "/clinical-studies/photos/13-17.avif"
+    },
+    "dermaloca-facials": {
+      "hero": [
+        "/clinical-studies/photos/15-9.avif"
+      ],
+      "facials": [
+        {
+          "name": "Hydration Facial",
+          "minutes": 60,
+          "price": 60,
+          "image": "/clinical-studies/photos/16-5.avif",
+          "description": "A gentle beauty break personalized to the needs of your skin. The clinic describes a refreshed, re-energized complexion."
+        },
+        {
+          "name": "Deep Cleansing Facial",
+          "minutes": 75,
+          "price": 75,
+          "image": "/clinical-studies/photos/16-6.avif",
+          "description": "A personalized facial focused on cleansing and helping skin feel balanced."
+        },
+        {
+          "name": "Acne Facial",
+          "minutes": 75,
+          "price": 75,
+          "image": "/clinical-studies/photos/16-9.avif",
+          "description": "Deep cleansing and exfoliation followed by extractions, massage and a concentrated serum."
+        },
+        {
+          "name": "Age-Defying Facial",
+          "minutes": 75,
+          "price": 90,
+          "image": "/clinical-studies/photos/16-7.avif",
+          "description": "A facial designed to address the appearance of fine lines and uneven tone."
+        },
+        {
+          "name": "Men’s Facial",
+          "minutes": 60,
+          "price": 60,
+          "image": "/clinical-studies/photos/16-8.avif",
+          "description": "Deep cleansing, exfoliation and extractions followed by a hand and shoulder massage and customized masque."
+        }
+      ]
+    }
+  }
+}

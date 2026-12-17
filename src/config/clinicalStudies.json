@@ -1,0 +1,489 @@
+[
+  {
+    "slug": "vascular-lesions",
+    "name": "Vascular Lesions",
+    "screen": "/clinical-studies/vascular-lesions.webp",
+    "image": "/clinical-studies/vascular-lesions-detail.webp",
+    "items": [
+      {
+        "title": "Safety and Efficacy of Dual 924 and 975nm Wavelength Laser for the Treatment of Primary Axillary Hyperhidrosis",
+        "file": "safety-and-efficacy-of-dual-924-and-975nm-wavelength-laser-for-the-treatment-of.pdf"
+      },
+      {
+        "title": "Laser Assisted Sweat Gland Reduction",
+        "file": "laser-assisted-sweat-gland-reduction.pdf"
+      },
+      {
+        "title": "A New Combined Treatment for Facial Rejuvenation Using an Optimized Pulsed Light Source Followed by a Fractional Laser",
+        "file": "a-new-combined-treatment-for-facial-rejuvenation-using-an-optimized-pulsed-light-source-followed-by-a-fractional-laser.pdf"
+      },
+      {
+        "title": "Intense Pulsed Light Systems",
+        "file": "intense-pulsed-light-systems.pdf"
+      },
+      {
+        "title": "Controlling Spectral Properties of Skin with Optical Clearing",
+        "file": "controlling-spectral-properties-of-skin-with-optical-clearning.pdf"
+      },
+      {
+        "title": "Analysis of the Spectral Output of Intense Pulsed Light Sources",
+        "file": "analysis-of-the-spectral-output-of-intense-pulsed-light-souces.pdf"
+      },
+      {
+        "title": "Absorption Characteristics of Tissues as a Basis for the Optimum Wavelength Choice in Photodermatology",
+        "file": "absorption-characteristics-of-tissue-as-a-basis-for-the-optimum-wavelength.pdf"
+      },
+      {
+        "title": "Photon Recycling as a Means of Increasing Efficacy and Safety of Flashlamp Systems",
+        "file": "photon-recycling-as-a-means-of-increasing-efficacy.pdf"
+      },
+      {
+        "title": "Spatially Confined Photothermolysis of Dermal Targets Using an IR-Fiberlaser in Combination with Focusing and Contact Cooling",
+        "file": "spatially-confined-photothermolysis-of-dermal-targers.pdf"
+      },
+      {
+        "title": "Extended Theory of Selective Photothermolysis",
+        "file": "extended-theory-of-selective-photothemolysis.pdf"
+      },
+      {
+        "title": "Selective Photothermolysis of Lipid-Rich Tissue",
+        "file": "selective-photothermolysis-of-lipid-rich-tissue.pdf"
+      },
+      {
+        "title": "Recent Developments in Cutaneous Lasers",
+        "file": "recent-developments-in-cutaneous-lasers.pdf"
+      },
+      {
+        "title": "Evaluation of Cooling Methods for Laser Dermatology",
+        "file": "evaluation-of-cooling-methods-for-laser-dermatology.pdf"
+      },
+      {
+        "title": "Epidermal Protection: A Comparative Analysis of Sapphire Contact and Cryogen Spray Cooling",
+        "file": "epidermal-protection-a-comparative-analysis.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "hair-removal",
+    "name": "Hair Removal",
+    "screen": "/clinical-studies/hair-removal.webp",
+    "image": "/clinical-studies/hair-removal-detail.webp",
+    "items": [
+      {
+        "title": "Optimization of a Laser Diode for Permanent Hair Reduction",
+        "file": "vectus-white-paper-2012v4.pdf"
+      },
+      {
+        "title": "Clinical Comparision of Four Hair Removal Lasers and Light Sources",
+        "file": "goldberg-hair_clinical-comparison-of-four-hair-removal-lasers.pdf"
+      },
+      {
+        "title": "Effects of Fluence and Pulse Duration for Flashlamp Exposure on Hair Follicles",
+        "file": "effects-of-fluence-and-pulsed-duration-for-flashlamp-exposure-on-hair.pdf"
+      },
+      {
+        "title": "Effects of Diode Laser Versus Flashlamp Exposure on Hair Follicles",
+        "file": "effects-of-diode-laser-versus-flashlamp-exposure-on-hair.pdf"
+      },
+      {
+        "title": "Efficacy and Safety of a Suction-Enhanced Filtered IPL System for Hair Management",
+        "file": "efficacy-and-safety-of-a-suction-enhanced-filtered-ipl-system.pdf"
+      },
+      {
+        "title": "Ruby Laser Hair Removal: Evaluation of Long-Term Efficacy and Side Effects",
+        "file": "ruby-laser-hair-removal-evaluation-of-long-term-efficacy-and-side-effects.pdf"
+      },
+      {
+        "title": "Low Fluence 1064nm Laser Hair Reduction for Pseudofolliculitis Barbae in Skin Types IV, V, and VI",
+        "file": "low-fluence-1064nm-laser-hair-reduction-for-pseudofolliculitis.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "skin-typing",
+    "name": "Skin Typing",
+    "screen": "/clinical-studies/skin-typing.webp",
+    "image": "/clinical-studies/skin-typing.webp",
+    "items": [
+      {
+        "title": "Real-Time Melanin Measurements to Optimize Treatment Settings and Avoid Complications",
+        "subject": "Measuring melanin before treatment",
+        "description": "A five-centre study compared starting settings based on melanin readings with settings clinicians selected for intense pulsed light (IPL).",
+        "file": "real-time-melanin.pdf"
+      },
+      {
+        "title": "Design and Evaluation of a Novel Portable Erythema Melanin Meter",
+        "subject": "A portable meter for redness and pigmentation",
+        "description": "Researchers built and tested a handheld instrument that uses reflected light to measure skin redness and pigmentation.",
+        "file": "design-and-evaluation-of-a-novel-prtable-erythema-melanin-meter.pdf"
+      },
+      {
+        "title": "Skin Pigmentation Index as a Predictive Parameter for Optimizing Laser and Light Treatments",
+        "subject": "Skin pigmentation and response to pulsed light",
+        "description": "This study examined how a pigmentation reading taken before light-based hair removal related to skin reactions.",
+        "file": "skin-pigmentation-index-as-a-predictive-parameter-for-optimizing-laser.pdf"
+      },
+      {
+        "title": "Objective Measurement Device for Melanin Optical Density:",
+        "subject": "How the Skintel melanin reader works",
+        "description": "This technical paper explains how Skintel uses reflected light at three wavelengths to estimate the amount of melanin in skin.",
+        "file": "skintel_technical.pdf"
+      },
+      {
+        "title": "New Methods for Guidance of Light-Based Treatments",
+        "subject": "Using Skintel readings to guide IPL test spots",
+        "description": "This clinical paper explored how measured melanin could guide the starting settings for IPL test spots.",
+        "file": "skintel_clinical_r2.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "before-after",
+    "name": "Before & After",
+    "screen": "/clinical-studies/before-after.webp",
+    "image": "/clinical-studies/before-after.webp",
+    "items": [],
+    "groups": [
+      {
+        "name": "Acne",
+        "files": [
+          "0-0.avif",
+          "0-1.avif",
+          "0-2.avif",
+          "0-3.avif",
+          "0-4.avif",
+          "0-5.avif",
+          "0-6.avif",
+          "0-7.avif",
+          "0-8.avif",
+          "0-9.avif",
+          "0-10.avif"
+        ]
+      },
+      {
+        "name": "Fat",
+        "files": [
+          "1-0.avif",
+          "1-1.avif",
+          "1-2.avif",
+          "1-3.avif",
+          "1-4.avif",
+          "1-5.avif"
+        ]
+      },
+      {
+        "name": "Fractional",
+        "files": [
+          "2-0.avif",
+          "2-1.avif",
+          "2-2.avif",
+          "2-3.avif",
+          "2-4.avif",
+          "2-5.avif",
+          "2-6.avif",
+          "2-7.avif",
+          "2-8.avif",
+          "2-9.avif",
+          "2-10.avif"
+        ]
+      },
+      {
+        "name": "Non-ablative Fractional",
+        "files": [
+          "3-0.avif",
+          "3-1.avif",
+          "3-2.avif",
+          "3-3.avif",
+          "3-4.avif",
+          "3-5.avif",
+          "3-6.avif",
+          "3-7.avif"
+        ]
+      },
+      {
+        "name": "Hair Removal",
+        "files": [
+          "4-0.avif",
+          "4-1.avif",
+          "4-2.avif",
+          "4-3.avif",
+          "4-4.avif",
+          "4-5.avif",
+          "4-6.avif",
+          "4-7.avif",
+          "4-8.avif"
+        ]
+      },
+      {
+        "name": "Laser Liposuction",
+        "files": [
+          "5-0.avif",
+          "5-1.avif",
+          "5-2.avif",
+          "5-3.avif",
+          "5-4.avif",
+          "5-5.avif",
+          "5-6.avif",
+          "5-7.avif",
+          "5-8.avif",
+          "5-9.avif",
+          "5-10.avif",
+          "5-11.avif",
+          "5-12.avif",
+          "5-13.avif",
+          "5-14.avif",
+          "5-15.avif",
+          "5-16.avif",
+          "5-17.avif",
+          "5-18.avif",
+          "5-19.avif",
+          "5-20.avif",
+          "5-21.avif",
+          "5-22.avif",
+          "5-23.avif"
+        ]
+      },
+      {
+        "name": "Laser Scar",
+        "files": [
+          "6-0.avif",
+          "6-1.avif",
+          "6-2.avif",
+          "6-3.avif",
+          "6-4.avif",
+          "6-5.avif",
+          "6-6.avif"
+        ]
+      },
+      {
+        "name": "Leg Veins",
+        "files": [
+          "7-0.avif",
+          "7-1.avif",
+          "7-2.avif"
+        ]
+      },
+      {
+        "name": "Photofacial",
+        "files": [
+          "8-0.avif",
+          "8-1.avif",
+          "8-2.avif",
+          "8-3.avif",
+          "8-4.avif",
+          "8-5.avif"
+        ]
+      },
+      {
+        "name": "Pigmentation",
+        "files": [
+          "9-0.avif",
+          "9-1.avif",
+          "9-2.avif",
+          "9-3.avif",
+          "9-4.avif",
+          "9-5.avif",
+          "9-6.avif",
+          "9-7.avif",
+          "9-8.avif"
+        ]
+      },
+      {
+        "name": "Soft Tissue",
+        "files": [
+          "10-0.avif",
+          "10-1.avif",
+          "10-2.avif",
+          "10-3.avif",
+          "10-4.avif",
+          "10-5.avif",
+          "10-6.avif"
+        ]
+      },
+      {
+        "name": "Stretch Marks",
+        "files": [
+          "11-0.avif",
+          "11-1.avif",
+          "11-2.avif",
+          "11-3.avif",
+          "11-4.avif"
+        ]
+      },
+      {
+        "name": "Vascular Lesions",
+        "files": [
+          "12-0.avif",
+          "12-1.avif",
+          "12-2.avif",
+          "12-3.avif",
+          "12-4.avif",
+          "12-5.avif",
+          "12-6.avif",
+          "12-7.avif"
+        ]
+      },
+      {
+        "name": "Clinic & Services",
+        "files": [
+          "13-0.avif",
+          "13-1.avif",
+          "13-2.avif",
+          "13-3.avif",
+          "13-4.avif",
+          "13-5.avif",
+          "13-6.avif",
+          "13-7.avif",
+          "13-8.avif",
+          "13-9.avif",
+          "13-10.avif",
+          "13-11.avif",
+          "13-12.avif",
+          "13-13.avif",
+          "13-14.avif",
+          "13-15.avif",
+          "13-16.avif",
+          "13-17.avif",
+          "13-18.avif",
+          "13-19.avif",
+          "13-20.avif",
+          "13-21.avif",
+          "13-22.avif"
+        ]
+      },
+      {
+        "name": "Skin & Treatment Examples",
+        "files": [
+          "14-0.avif",
+          "14-1.avif",
+          "14-2.avif",
+          "14-3.avif",
+          "14-4.avif",
+          "14-5.avif",
+          "14-6.avif",
+          "14-7.avif",
+          "14-8.avif",
+          "14-9.avif",
+          "14-10.avif",
+          "14-11.avif",
+          "14-12.avif",
+          "14-13.avif",
+          "14-14.avif",
+          "14-15.avif",
+          "14-16.avif",
+          "14-17.avif",
+          "14-18.avif",
+          "14-19.avif",
+          "14-20.avif"
+        ]
+      },
+      {
+        "name": "Homepage & Banners",
+        "files": [
+          "15-0.avif",
+          "15-1.avif",
+          "15-2.avif",
+          "15-3.avif",
+          "15-4.avif",
+          "15-5.avif",
+          "15-6.avif",
+          "15-7.avif",
+          "15-8.avif",
+          "15-9.avif",
+          "15-10.avif",
+          "15-11.avif",
+          "15-12.avif",
+          "15-13.avif",
+          "15-14.avif",
+          "15-15.avif",
+          "15-16.avif",
+          "15-17.avif",
+          "15-18.avif",
+          "15-19.avif",
+          "15-20.avif",
+          "15-21.avif",
+          "15-22.avif",
+          "15-23.avif",
+          "15-24.avif",
+          "15-25.avif",
+          "15-26.avif"
+        ]
+      },
+      {
+        "name": "Facials & Treatments",
+        "files": [
+          "16-0.avif",
+          "16-1.avif",
+          "16-2.avif",
+          "16-3.avif",
+          "16-4.avif",
+          "16-5.avif",
+          "16-6.avif",
+          "16-7.avif",
+          "16-8.avif",
+          "16-9.avif"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "photorejuvenation",
+    "name": "Photorejuvenation",
+    "screen": "/clinical-studies/photorejuvenation.webp",
+    "image": "/clinical-studies/photorejuvenation.webp",
+    "items": [
+      {
+        "title": "The Efficacy of a Dual Filter Handpiece (500-670nm and 870-1200nm) of an Intense Pulse Light Device for the Treatment of Facial Telangiectasia.",
+        "file": "the-efficacy-of-a-dual-filter-handpiece.pdf"
+      },
+      {
+        "title": "Clearance of Port Wine Stains Following Optimized Pulsed Light Treatments",
+        "file": "clearance-of-port-wine-stains-following-optimized-pulsed-light-treatments.pdf"
+      },
+      {
+        "title": "Split-face randomized treatment of facial telangiectasia comparing pulsed dye laser and an intense pulsed light handpiece",
+        "file": "split-face_facialtelangietasia2012.pdf"
+      },
+      {
+        "title": "Characterization of an Optimized Light Source and Comparison to Pulsed Dye Laser for Superficial and Deep Vessel Clearance",
+        "file": "characterization-of-an-optimized-light-source-and.pdf"
+      },
+      {
+        "title": "New Optimized Light Source for Treatment of Vascular Lesions of the Skin",
+        "file": "maxgwhitepaper2_final.pdf"
+      },
+      {
+        "title": "Optimum Spectrum and Pulse Shape for Vascular Lesion Treatment: The Science Behind MaxG",
+        "file": "maxgwhitepaper_2010.pdf"
+      },
+      {
+        "title": "Randomized Study of Intense Pulsed Light and Pulsed Dye Laser in The Treatment of Facial Telangiectasia",
+        "file": "randomized-study-of-intense-pulsed-light.pdf"
+      },
+      {
+        "title": "Comparison of StarLux LuxG with Long Pulsed PDL, Long Pulsed KTP, and Traditional IPL for Treatment of Telangiectasias",
+        "file": "comparison-of-starlux-luxg-with-long-pulsed-pdl.pdf"
+      },
+      {
+        "title": "Comparison Treatments for Vascular Lesions with the Vbeam® and the StarLux IPL",
+        "file": "commparison-treatments-for-vascular-lesions-with-the-vbeam-and-ipl.pdf"
+      },
+      {
+        "title": "Split-Face Skin Rejuvenation of Photo-Aged Skin Comparing Palomar Pulsed Light System and Syneron ELOS Technology",
+        "file": "split-face-skin-rejuvenation-of-photoaged-skin.pdf"
+      },
+      {
+        "title": "Increased Efficacy in Treatment of Facial Telangiectasia and Rosacea Utilizing StarLux IPL Technology with Variable Pulsewidth and Fluence",
+        "file": "increased-efficact-in-treatment-of-facial-telangiectasia-and-rosacea.pdf"
+      },
+      {
+        "title": "Split Treatment of Photodamaged Skin with KTP 532nm Laser with 10mm Handpiece Versus IPL: A Cheek-to-Cheek Comparison",
+        "file": "split-treatment-of-photodamaged-skin.pdf"
+      },
+      {
+        "title": "Intense Pulsed Light Treatment of Photoaged Facial Skin",
+        "file": "intense-pulsed-light-treatment-of-photoaged-facial-skin.pdf"
+      }
+    ]
+  }
+]

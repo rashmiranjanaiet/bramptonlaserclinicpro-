@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1200" viewBox="0 0 500 1000" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".14" y2="1">
+      <stop stop-color="#967146"/><stop offset=".14" stop-color="#fae4ad"/>
+      <stop offset=".37" stop-color="#bc9566"/><stop offset=".57" stop-color="#eed4a3"/>
+      <stop offset="1" stop-color="#986833"/>
+    </linearGradient>
+    <path id="jamb" d="M31 1000V31H469V1000"/>
+  </defs>
+  <use href="#jamb" stroke="#684728" stroke-width="35" opacity=".13"/>
+  <use href="#jamb" stroke="#513416" stroke-width="25"/>
+  <use href="#jamb" stroke="url(#metal)" stroke-width="21"/>
+  <use href="#jamb" stroke="#ffeec9" stroke-width="2"/>
+  <path d="M23 1000V23H477V1000" stroke="#ffefc5" stroke-width="2"/>
+  <path d="M39 1000V39H461V1000" stroke="#916138" stroke-width="2"/>
+</svg>

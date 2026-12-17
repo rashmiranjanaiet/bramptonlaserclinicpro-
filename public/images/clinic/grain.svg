@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="320" viewBox="0 0 1400 320" preserveAspectRatio="none">
+  <filter id="grain" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feTurbulence baseFrequency=".46" numOctaves="2" seed="12" type="fractalNoise" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="380" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <path fill="white" d="M-200 -200H700V520H-200Z" filter="url(#grain)"/>
+</svg>

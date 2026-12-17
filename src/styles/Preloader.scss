@@ -1,0 +1,73 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// The initial preview and both sliding panels share one replaceable artwork.
+.preloader, .preloader__preview {
+    @include fullscreen;
+    z-index: $z-preloader;
+    overflow: hidden;
+    --art-height: min(100dvh, 61vw);
+    @media (orientation: portrait) { --art-height: 69vw; }
+    @media (min-aspect-ratio: 2/1) { --art-height: min(50vw, 116dvh); }
+}
+
+.preloader__half, .preloader__preview {
+    background: radial-gradient(ellipse at center, #670b20 0%, #24040e 42%, #0d0306 74%);
+    &::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: var(--art-height);
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        background: var(--welcome-art) center/auto 100% no-repeat;
+        @media (max-aspect-ratio: 100/61) {
+            mask-image: linear-gradient(transparent, black 10%, black 90%, transparent);
+        }
+        @media (min-aspect-ratio: 232/100) {
+            mask-image: linear-gradient(to right, transparent, black 16%, black 84%, transparent);
+        }
+    }
+}
+
+.preloader__half {
+    position: absolute;
+    inset: 0;
+    will-change: transform;
+    &:first-child { clip-path: inset(0 calc(50% - 1px) 0 0); }
+    &:nth-child(2) { clip-path: inset(0 0 0 50%); }
+}
+
+.preloader__progress {
+    position: absolute;
+    left: 50%;
+    top: calc(50% + var(--art-height) * .278);
+    transform: translate(-50%,-50%);
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    color: #fff4ed;
+    font: 500 clamp(13px, 1.1vw, 20px)/1 'Clinic Sans', Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .1em;
+    text-shadow: 0 0 12px #ff496c;
+    span { min-width: 4ch; text-align: center; }
+    &::before, &::after {
+        content: '';
+        width: clamp(56px, 8vw, 165px);
+        height: 2px;
+        background: linear-gradient(to right, #ff6b87, #ffe7e7) left / calc(100% * var(--loaded, 0)) 100% no-repeat, #fca4b337;
+        box-shadow: 0 0 9px #f61e4e80;
+    }
+    &::before { transform: scaleX(-1); }
+}
+
+// Menu shortcuts have their own transition. The Welcome artwork plays once.
+.room-transition {
+    @include fullscreen;
+    z-index: $z-preloader;
+    overflow: hidden;
+    &__half { position: absolute; inset: 0; background: #fff8f1 url('/textures/paper-texture.webp') center / cover; }
+    &__overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+}

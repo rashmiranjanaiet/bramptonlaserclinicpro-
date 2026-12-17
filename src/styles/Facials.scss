@@ -1,0 +1,202 @@
+dialog.facials {
+    --rose: #ac4246;
+    --line: 1px solid #b884654b;
+    --gutter: clamp(24px, 5vw, 86px);
+    margin: auto;
+    width: min(95vw, 1640px);
+    height: min(94dvh, 1080px);
+    max-height: 100dvh;
+    max-width: 100vw;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #fff9ec;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at 100% 100%, #f6e0d0, transparent 58%), #fffaf3;
+    box-shadow: 0 24px 100px #421e214a;
+    color: #34201e;
+    font: 400 16px/1.5 'Clinic Sans', Arial, sans-serif;
+    color-scheme: light;
+    overscroll-behavior: contain;
+
+    &[open] {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+        animation: facials-open .4s ease-out;
+    }
+    &::backdrop {
+        background: #3c252552;
+        backdrop-filter: blur(20px);
+    }
+    header, nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: clamp(10px, 2dvh, 24px) var(--gutter);
+    }
+    header::after {
+        content: '';
+        flex: 1;
+        border-top: var(--line);
+        order: 1;
+    }
+    header button { order: 2; }
+    nav { justify-content: center; color: #774c42; }
+    h1, nav span, .facials-count, dt {
+        font: 560 clamp(10px, .84vw, 14px)/1.4 'Clinic Sans', Arial, sans-serif;
+        text-transform: uppercase;
+        letter-spacing: .16em;
+    }
+    h1 { font-size: clamp(12px, 1vw, 17px); }
+    svg {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+    :focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+    button {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: var(--line);
+        border-radius: 50%;
+        transition: background-color .25s;
+        &[aria-disabled='true'] { opacity: .4; cursor: default; }
+        &:hover:not([aria-disabled='true']) { background: #eed5c6; }
+    }
+    article {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 6vw;
+        align-items: center;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        padding: 12px var(--gutter);
+    }
+    .facials-photos {
+        position: relative;
+        width: min(100%, 88dvh);
+        justify-self: center;
+        aspect-ratio: 600 / 461;
+        overflow: hidden;
+        border-radius: 4px;
+        box-shadow: 0 12px 42px #9355381c;
+    }
+    img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity .65s ease;
+        &[data-active='true'] {
+            z-index: 1;
+            opacity: 1;
+            transition: none;
+            animation: facials-reveal .82s cubic-bezier(.2, .74, .2, 1);
+        }
+    }
+    .facials-details { animation: facials-rise .68s cubic-bezier(.2, .74, .2, 1); }
+    .facials-count {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        color: var(--rose);
+        font-variant-numeric: tabular-nums;
+        &::before { content: ''; width: 42px; height: 1px; background: #bd8561; }
+    }
+    h2 {
+        font-size: clamp(42px, min(5.4vw, 9.5dvh), 98px);
+        line-height: 1;
+        font-weight: 430;
+        letter-spacing: -.065em;
+        margin: .3em 0;
+        text-wrap: balance;
+    }
+    em {
+        color: var(--rose);
+        font: italic 400 1.08em/1 'Clinic Serif', Georgia, serif;
+        letter-spacing: -.035em;
+    }
+    p {
+        max-width: 43ch;
+        color: #624e48;
+        font-size: clamp(15px, 1.2vw, 20px);
+        line-height: 1.62;
+        text-wrap: pretty;
+    }
+    dl {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        border-top: var(--line);
+        padding-top: clamp(16px, 2.6dvh, 32px);
+        margin: clamp(22px, 4dvh, 48px) 0;
+    }
+    dt { color: #775248; }
+    dd { font-size: clamp(20px, 1.8vw, 31px); letter-spacing: -.04em; margin-top: 4px; }
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 18px;
+        color: white;
+        background: var(--rose);
+        font-size: clamp(15px, 1.1vw, 19px);
+        font-weight: 530;
+        padding: 1em 1.65em;
+        border-radius: 100px;
+        transition: background-color .25s;
+        &:hover { background: #853138; }
+    }
+
+    @media (max-width: 760px), (max-aspect-ratio: 4/5) {
+        --gutter: clamp(20px, 6vw, 56px);
+        width: 100vw;
+        height: 100dvh;
+        border: 0;
+        border-radius: 0;
+        header, nav { padding-block: 10px; gap: 15px; }
+        nav { padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+        article {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 2.4dvh;
+            align-content: safe center;
+            justify-items: center;
+            padding-block: 6px;
+        }
+        .facials-photos { width: min(100%, 41dvh); }
+        .facials-copy { width: min(100%, 490px); }
+        h2 { font-size: clamp(34px, 9.4vw, 56px); margin: .23em 0; }
+        p { font-size: 15px; line-height: 1.45; }
+        dl { margin: 2dvh 0; padding-top: 1.6dvh; }
+        a { padding: .78em 1.4em; }
+    }
+
+    @media (max-height: 640px) {
+        header, nav { padding-block: 5px; }
+        h2 { font-size: 34px; margin: .2em 0; }
+        p { font-size: 14px; line-height: 1.4; }
+        dl { margin: 12px 0; padding-top: 9px; }
+        a { padding: .72em 1.25em; }
+        @media (max-width: 760px) { .facials-photos { max-width: 35dvh; } }
+    }
+}
+
+@keyframes facials-open {
+    from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes facials-reveal {
+    from { clip-path: inset(0 48%); transform: scale(1.07); }
+    to { clip-path: inset(0); transform: scale(1); }
+}
+@keyframes facials-rise {
+    from { opacity: 0; transform: translateY(22px); }
+}
+@media (prefers-reduced-motion: reduce) {
+    dialog.facials[open], dialog.facials[open] * {
+        animation: none;
+        transition: none;
+    }
+}

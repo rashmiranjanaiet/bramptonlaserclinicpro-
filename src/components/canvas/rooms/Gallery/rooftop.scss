@@ -1,0 +1,110 @@
+.roof-light,
+.roof-step {
+    padding: 0;
+    cursor: pointer;
+    touch-action: none;
+    color: #422515;
+    &:focus-visible {
+        outline: 2px solid #975025;
+        outline-offset: 3px;
+    }
+}
+.roof-light {
+    position: relative;
+    display: block;
+    background: transparent;
+    border: 0;
+    width: clamp(46px, 10dvh, 18vw);
+    height: clamp(50px, 13dvh, 22vw);
+    border-radius: 50%;
+    span {
+        position: absolute;
+        left: 50%;
+        top: 94%;
+        width: max-content;
+        max-width: 15vw;
+        transform: translateX(-50%);
+        color: #452614;
+        text-shadow:
+            0 1px 4px #fff,
+            0 0 10px #fff,
+            0 0 6px #fff;
+        font:
+            550 clamp(11px, 1.13vw, 19px)/1.18 'Clinic Sans',
+            sans-serif;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+        transition: transform 0.2s;
+    }
+    &:hover span,
+    &:focus-visible span {
+        transform: translate(-50%, 3px);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+}
+.roof-step {
+    display: grid;
+    place-items: center;
+    width: clamp(38px, 4vw, 52px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid #fff9ed;
+    background: #fff9eadb;
+    box-shadow: 0 3px 20px #47240f26;
+    &:hover {
+        background: #fff;
+    }
+}
+@media (max-aspect-ratio: 9/10) {
+    .roof-light span {
+        max-width: 18vw;
+        font-size: clamp(9px, 2.55vw, 14px);
+        overflow-wrap: anywhere;
+    }
+}
+@media (max-height: 550px) {
+    .roof-light span {
+        top: 88%;
+        font-size: 11px;
+    }
+}
+
+// Fade the image into white, then let the white dissolve into the sky.
+.roof-cloud {
+    position: absolute;
+    left: 50%;
+    bottom: calc(50% + min(6.5dvh, 11.5vw));
+    width: min(15.4vw, 22.5dvh, 232px);
+    aspect-ratio: 4 / 3;
+    translate: -50% 0;
+    transform-origin: center bottom;
+    overflow: hidden;
+    background: white;
+    mask-image: radial-gradient(ellipse 50% 50%, #000 48%, #000e 60%, #0008 74%, #0002 87%, transparent);
+
+    // Keep each square of the atlas undistorted at both aspect ratios.
+    &::before {
+        content: '';
+        position: absolute;
+        width: 86%;
+        aspect-ratio: 1;
+        top: 52%;
+        left: 7%;
+        translate: 0 -50%;
+        background: url('/textures/gallery/rooftop/services.webp') calc(var(--col) * 50%) calc(var(--row) * 50%) / 300% 300%;
+    }
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse 50% 50%, transparent 36%, #fff2 51%, #fffa 69%, white 85%);
+    }
+}
+@media (max-aspect-ratio: 9/10) {
+    .roof-cloud { width: 18.7vw; aspect-ratio: 1.12; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .roof-cloud { transition: scale .65s ease-in-out; }
+    .roof-light:is(:hover, :focus-visible) .roof-cloud { scale: 1.08; }
+}
